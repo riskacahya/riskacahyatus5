@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Contoh CSS Lengkap</title>
+
+    <!-- CSS EXTERNAL -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- CSS INTERNAL -->
+    <style>
+        /* CSS BASIC 1: Selector & Color */
+        body {
+            font-family: Arial;
+            background-color: #f0f0f5;
+        }
+
+        /* CSS BASIC 2: Class */
+        .judul {
+            color: navy;
+            text-align: center;
+        }
+
+        /* CSS BASIC 3: ID */
+        #paragraf {
+            font-size: 18px;
+            color: purple;
+        }
+
+        /* CSS BASIC 4: Padding & Margin */
+        .box {
+            margin: 20px;
+            padding: 15px;
+            background-color: lightblue;
+        }
+
+        /* CSS BASIC 5: Border */
+        .border {
+            border: 2px solid black;
+        }
+
+        /* CSS ADVANCED 1: Hover */
+        .hover:hover {
+            background-color: yellow;
+        }
+
+        /* FLEXBOX */
+        .flex-container {
+            display: flex;
+            justify-content: space-around;
+            background-color: #ddd;
+            padding: 10px;
+        }
+
+        .flex-item {
+            background-color: teal;
+            color: white;
+            padding: 20px;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            body {
+                background-color: lightpink;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1 class="judul">Belajar CSS Lengkap</h1>
+
+    <!-- INLINE CSS -->
+    <p style="color:red; font-weight:bold;">
+        Ini adalah contoh CSS Inline
+    </p>
+
+    <p id="paragraf">
+        Ini contoh CSS Internal dengan ID selector
+    </p>
+
+    <div class="box border hover">
+        Ini contoh box dengan margin, padding, border, dan hover
+    </div>
+
+    <!-- FLEXBOX -->
+    <h2>Flexbox</h2>
+    <div class="flex-container">
+        <div class="flex-item">Item 1</div>
+        <div class="flex-item">Item 2</div>
+        <div class="flex-item">Item 3</div>
+    </div>
+
+    <!-- GRID -->
+    <h2>Grid</h2>
+    <div class="grid-container">
+        <div class="grid-item">A</div>
+        <div class="grid-item">B</div>
+        <div class="grid-item">C</div>
+        <div class="grid-item">D</div>
+    </div>
+
+</body>
+</html>
